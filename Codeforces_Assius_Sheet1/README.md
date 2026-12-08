@@ -18,3 +18,6 @@
 | **D** | Difference | [رابط المسألة](https://codeforces.com) | ✅ تم الحل |
 | **F** | Digits Summation | [رابط المسألة](https://codeforces.com) | ✅ تم الحل |
 | **G** | Summation from 1 to N | [رابط المسألة](https://codeforces.com) | ✅ تم الحل |
+| **H** | Two numbers | [رابط المسألة](https://codeforces.com) | تم الحل ✅ |
+| **I** | Welcome for you with Conditions | [رابط المسألة](https://codeforces.com) | تم الحل ✅ |
+| **J** | Multiples | [رابط المسألة](https://codeforces.com) | تم الحل ✅ |
