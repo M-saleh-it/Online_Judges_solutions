@@ -6,10 +6,6 @@ void printRec(int n){
     }
     cout<<"I love Recursion\n";
     printRec(n-1);
-
-        
- 
-
     }
 int main(){
     int n;
